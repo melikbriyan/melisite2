@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Le Monde Complet de Melik</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(to right, #f0f8ff, #e6f2ff);
+        color: #333;
+        overflow-x: hidden;
+    }
+    header {
+        padding: 50px 20px;
+        background-color: #4a90e2;
+        color: white;
+        text-align: center;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    h1 { margin: 0; font-size: 3em; }
+    h2 { color: #4a90e2; margin-top: 20px; }
+
+    .section {
+        padding: 30px 40px;
+        margin: 25px auto;
+        max-width: 900px;
+        background-color: #f9f9f9;
+        border-radius: 18px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.15);
+        transition: transform 0.3s ease, background-color 0.3s ease;
+        position: relative;
+    }
+    .section:hover { transform: scale(1.02); }
+    .trait { margin: 10px 0; line-height:1.5em; }
+
+    button {
+        margin: 10px 5px;
+        padding: 14px 25px;
+        font-size: 1.15em;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        background-color: #FFD700;
+        color: #001f3f;
+        font-weight: bold;
+        transition: transform 0.2s, background-color 0.3s;
+    }
+    button:hover { transform: scale(1.05); background-color: #FFB800; }
+    a.button-link { text-decoration: none; color: #001f3f; }
+
+    #story, #loveStory, #flirt, #sports, #friends, #solitude { 
+        margin-top: 20px; 
+        font-size: 1.15em; 
+        line-height: 1.7em; 
+        display: none; 
+        text-align: left;
+    }
+
+    footer { text-align: center; padding: 35px; background-color: #e6f2ff; margin-top: 50px; font-size:1em; }
+
+    .adventure-section {
+        background: linear-gradient(to right, #001f3f, #0074D9);
+        color: #fff;
+        padding: 35px 45px;
+        border-radius: 20px;
+        margin: 30px auto;
+        max-width: 900px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    .adventure-section h2 { color: #FFD700; }
+
+    .petal {
+        position: absolute;
+        width: 25px;
+        height: 25px;
+        background: url('https://upload.wikimedia.org/wikipedia/commons/0/0b/Red_rose_icon.svg') no-repeat center center;
+        background-size: contain;
+        animation: floatPetal linear infinite;
+    }
+    @keyframes floatPetal {
+        0% { transform: translateY(0px) rotate(0deg); opacity: 1; }
+        100% { transform: translateY(-900px) rotate(360deg); opacity: 0; }
+    }
+
+    .rose {
+        width: 50px;
+        position: absolute;
+        animation: floatRose 8s infinite;
+    }
+    @keyframes floatRose {
+        0% { transform: translateY(100%); opacity:0;}
+        50% { opacity:1;}
+        100% { transform: translateY(-10%) rotate(360deg); opacity:0;}
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Le Monde Complet de Melik</h1>
+    <p>Curieux, réfléchi, solitaire mais aventurier dans l'univers infini des idées</p>
+</header>
+
+<div class="section">
+    <h2>Profil général</h2>
+    <p><strong>Nom préféré :</strong> Melik</p>
+    <p><strong>Études :</strong> Tronc commun, cycle ingénieur, 2ème année</p>
+    <p><strong>Domaine d’intérêt :</strong> Sciences, informatique, création de sites web, technologies numériques</p>
+    <p><strong>Localisation :</strong> Douala, Cameroun</p>
+</div>
+
+<div class="section">
+    <h2>Personnalité et Habitudes</h2>
+    <div class="trait"><strong>Curiosité :</strong> Toujours en quête de comprendre chaque détail.</div>
+    <div class="trait"><strong>Méthodique :</strong> Suit des étapes claires et vérifie chaque détail.</div>
+    <div class="trait"><strong>Persévérance :</strong> Ne lâche jamais un problème tant qu’il n’est pas résolu.</div>
+    <div class="trait"><strong>Ouverture :</strong> Accueille les conseils et expériences nouvelles.</div>
+    <div class="trait"><strong>Créativité :</strong> Imagine de nouvelles solutions et explore les idées.</div>
+    <div class="trait"><strong>Solitude :</strong> Apprécie ses moments seul pour réfléchir et créer.</div>
+</div>
+
+<div class="section">
+    <h2>Portrait imagé</h2>
+    <p>Melik est un explorateur dans un laboratoire futuriste et infini. Chaque idée est un couloir à explorer, chaque problème un labyrinthe à résoudre. Il avance méthodique et créatif, découvrant des solutions comme on découvre des trésors perdus.</p>
+</div>
+
+<div class="section adventure-section">
+    <h2>Aventure et vie de Melik</h2>
+    <button onclick="toggle('story')">Découvrir l'aventure !</button>
+    <div id="story">
+        <p>Melik avance dans un monde rempli de codes et de mystères. Chaque problème devient une énigme, chaque solution illumine son chemin. Il construit des mondes virtuels et laisse sa curiosité guider ses pas.</p>
+        <button onclick="toggle('loveStory')">Vie amoureuse 🌹</button>
+    </div>
+
+    <div id="loveStory">
+        <p>Melik a rencontré Amandine, mais il ne partageait pas les mêmes sentiments. Depuis, il n’a trouvé personne d’autre capable de capturer son cœur.</p>
+        <button onclick="toggle('flirt')">Un flirt manqué 💔</button>
+    </div>
+
+    <div id="flirt">
+        <p>Alexia a failli ébranler le cœur de Melik, mais elle ne voulait que flirter, renforçant son côté prudent et solitaire.</p>
+        <button onclick="toggle('sports')">Passions sportives 🏀⚽</button>
+    </div>
+
+    <div id="sports">
+        <p>Melik aime jouer au foot et au basket, principalement pour le plaisir et la camaraderie.</p>
+        <button onclick="toggle('friends')">Cercle d’amis 🤝</button>
+    </div>
+
+    <div id="friends">
+        <p>Melik est attentionné et protecteur envers ses amis, agit comme un grand frère, aide et conseille sans chercher à briller pour lui-même.</p>
+        <button onclick="toggle('solitude')">Côté solitaire 🌌</button>
+    </div>
+
+    <div id="solitude">
+        <p>Melik reste profondément solitaire, même entouré, pour réfléchir, créer et rêver.</p>
+    </div>
+
+    <h2>Réseaux sociaux</h2>
+    <button><a class="button-link" href="https://www.tiktok.com/@melikachile" target="_blank">TikTok (@melikachile)</a></button>
+    <button><a class="button-link" href="https://www.instagram.com/merdin_d_achil" target="_blank">Instagram (@merdin_d_achil)</a></button>
+</div>
+
+<footer>
+    <p>Un site interactif pour explorer le monde mystérieux et aventureux de Melik</p>
+</footer>
+
+<script>
+function toggle(id){
+    const e = document.getElementById(id);
+    e.style.display = e.style.display === "none" || e.style.display === "" ? "block" : "none";
+}
+
+// Pétales animés
+for(let i=0;i<20;i++){
+    const petal = document.createElement('div');
+    petal.className = 'petal';
+    petal.style.left = Math.random()*90 + 'vw';
+    petal.style.animationDuration = (5+Math.random()*5)+'s';
+    petal.style.bottom = '-50px';
+    document.body.appendChild(petal);
+}
+
+// Roses flottantes
+const rosePositions = [10, 30, 50, 70, 90];
+rosePositions.forEach((pos, i) => {
+    const rose = document.createElement('img');
+    rose.src = "https://upload.wikimedia.org/wikipedia/commons/4/49/Red_Rose.svg";
+    rose.className = 'rose';
+    rose.style.left = pos + '%';
+    rose.style.animationDelay = (i*2)+'s';
+    document.body.appendChild(rose);
+});
+</script>
+
+</body>
+</html>
